@@ -1,6 +1,6 @@
 {
   "name": "freightutils-mcp",
-  "version": "2.34.6",
+  "version": "2.34.7",
   "mcpName": "io.github.SoapyRED/freightutils",
   "description": "Neutral freight reference + validation layer for AI agents — ADR dangerous goods, HS codes, customs duty, tariff, ICS2, airlines, airports, UN/LOCODE, Incoterms, identifier validation and freight math. Every tool returns a typed, source-cited envelope.",
   "author": "FreightUtils <contact@freightutils.com>",
