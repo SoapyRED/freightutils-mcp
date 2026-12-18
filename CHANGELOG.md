@@ -1,5 +1,18 @@
 # Changelog
 
+## 2.34.7 — 2026-12-18
+
+Text only: no tool added, removed or changed in shape.
+
+The descriptions of `airport_lookup` and `nearest_airport`, and the README's tool table, now say 86,414 airports. That is
+the number of airports in OurAirports' airport file of 5 December 2026, which the API answers from. 2.34.6 said 86,281,
+the figure from the 6 November refresh.
+
+The package's description on npm and in the MCP Registry now names its customs duty, tariff and ICS2 tools, which the
+package already had. To fit the registries' length limits, other words in both descriptions were shortened.
+
+No input, output or behaviour change. Still 28 tools.
+
 ## 2.34.6 — 2026-11-23
 
 Three tools added, one removed from the list: a patch number, but not a text-only release. The package now lists 28

@@ -1602,7 +1602,7 @@ const airportCitation = (result: unknown) => {
 
 const airportLookup: ToolDef = {
   name: 'airport_lookup',
-  description: `Look up an airport by IATA code ("LHR"), ICAO code ("EGLL") or free-text name/city search (OurAirports, public domain). Covers 86,281 airports worldwide (OurAirports, public domain, cross-checked vs OpenFlights + Wikidata). Provide ONE of iata, icao or query; ambiguous name searches return ranked candidates; an unknown code errors. For airports near a coordinate use nearest_airport; for carriers and AWB prefixes airline_lookup; for general transport locations unlocode_lookup. ${RATE} Reference data only — not for navigation.`,
+  description: `Look up an airport by IATA code ("LHR"), ICAO code ("EGLL") or free-text name/city search (OurAirports, public domain). Covers 86,414 airports worldwide (OurAirports, public domain, cross-checked vs OpenFlights + Wikidata). Provide ONE of iata, icao or query; ambiguous name searches return ranked candidates; an unknown code errors. For airports near a coordinate use nearest_airport; for carriers and AWB prefixes airline_lookup; for general transport locations unlocode_lookup. ${RATE} Reference data only — not for navigation.`,
   schema: z.object({
     iata: z.string().regex(/^[A-Za-z]{3}$/, 'IATA code must be 3 letters (e.g. "LHR")').optional().describe('Exact 3-letter IATA code.'),
     icao: z.string().regex(/^[A-Za-z0-9]{4}$/, 'ICAO code must be 4 characters (e.g. "EGLL")').optional().describe('Exact 4-character ICAO code / ident.'),
@@ -1624,7 +1624,7 @@ const airportLookup: ToolDef = {
 
 const nearestAirport: ToolDef = {
   name: 'nearest_airport',
-  description: `The airports nearest a latitude/longitude you provide, sorted by great-circle distance (distance_km on each). Searches 86,281 airports (OurAirports, public domain). By default only airports with scheduled airline service and an IATA code are ranked — never a heliport or a closed field; include_all: true ranks every type except closed fields. Does NOT geocode place names — pass coordinates you already hold; nothing is stored. For an exact code or name lookup use airport_lookup; for named transport locations unlocode_lookup. ${RATE} Reference data only — not for navigation.`,
+  description: `The airports nearest a latitude/longitude you provide, sorted by great-circle distance (distance_km on each). Searches 86,414 airports (OurAirports, public domain). By default only airports with scheduled airline service and an IATA code are ranked — never a heliport or a closed field; include_all: true ranks every type except closed fields. Does NOT geocode place names — pass coordinates you already hold; nothing is stored. For an exact code or name lookup use airport_lookup; for named transport locations unlocode_lookup. ${RATE} Reference data only — not for navigation.`,
   schema: z.object({
     latitude: z.number().min(-90).max(90).describe('Latitude, decimal degrees.'),
     longitude: z.number().min(-180).max(180).describe('Longitude, decimal degrees.'),
